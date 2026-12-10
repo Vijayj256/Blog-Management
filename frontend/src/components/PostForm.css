@@ -1,0 +1,104 @@
+.page-narrow {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.page-title {
+  font-size: clamp(30px, 4vw, 42px);
+  margin-bottom: 28px;
+}
+
+.form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field--narrow {
+  max-width: 260px;
+}
+
+.field label,
+.field .label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field input[type='text'],
+.field input[type='date'],
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 200px;
+  line-height: 1.6;
+}
+
+.form__image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 240px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px rgb(29 26 22 / 8%);
+}
+
+.field--error input,
+.field--error textarea {
+  border-color: var(--danger);
+}
+
+.field__help {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 20px;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.field__error {
+  color: var(--danger);
+}
+
+.hint {
+  color: var(--ink-faint);
+  font-size: 13px;
+}
+
+.form__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 20px;
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 760px) {
+  .form {
+    padding: 20px;
+  }
+}

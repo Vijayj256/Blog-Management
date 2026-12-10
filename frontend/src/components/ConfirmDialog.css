@@ -1,0 +1,29 @@
+.dialog {
+  width: min(420px, 100% - 32px);
+  border: none;
+  border-radius: var(--radius);
+  padding: 28px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 20px 60px rgb(29 26 22 / 25%);
+}
+
+.dialog::backdrop {
+  background: rgb(29 26 22 / 45%);
+}
+
+.dialog__title {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.dialog__message {
+  margin: 0 0 24px;
+  color: var(--ink-soft);
+}
+
+.dialog__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

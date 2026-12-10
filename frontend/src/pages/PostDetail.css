@@ -1,0 +1,58 @@
+.post {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 28px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.back:hover {
+  color: var(--ink);
+}
+
+.post__title {
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+
+.post__actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.post__image {
+  margin: 0 0 36px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--line);
+}
+
+.post__image img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+}
+
+.post__content {
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.post__updated {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--ink-faint);
+}
